@@ -1,7 +1,7 @@
 # LLM Internship: Text2SQL Application
 
 ### Getting Started
-This repo contains two python notebook files([database_creation.ipynb](../database_creation.ipynb) and [model_retrain.ipynb](../model_retrain.ipynb)), a .py script file(app.py) and a sqlite3 database file ([internship.db](../internship.db)).
+This repo contains two python notebook files([database_creation.ipynb](database_creation.ipynb) and [model_retrain.ipynb](model_retrain.ipynb)), a .py script file(app.py) and a sqlite3 database file ([internship.db](../internship.db)).
 Dependencies for the application(saved trained model and tokenizer, checkpoints, JSON files and metadata in 'mlruns' and 'results' folders)
 couldn't uploaded to to size constraints.
 
