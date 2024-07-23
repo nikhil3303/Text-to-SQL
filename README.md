@@ -1,7 +1,7 @@
 # LLM Internship: Text2SQL Application
 
 ### Getting Started
-This repo contains two python notebook files(database_creation.ipynb and model_retrain.ipynb), a .py script file(app.py) and a sqlite3 database file (internship.db).
+This repo contains two python notebook files([database_creation.ipynb](../database_creation.ipynb) and [model_retrain.ipynb](../model_retrain.ipynb)), a .py script file(app.py) and a sqlite3 database file ([internship.db](../internship.db)).
 Dependencies for the application(saved trained model and tokenizer, checkpoints, JSON files and metadata in 'mlruns' and 'results' folders)
 couldn't uploaded to to size constraints.
 
@@ -27,6 +27,7 @@ For the script to run, the model, the tokenizer, the database files should be in
 
 ### Citation
 
+Paper reference
 ```
 @article{2020t5,
   author  = {Colin Raffel and Noam Shazeer and Adam Roberts and Katherine Lee and Sharan Narang and Michael Matena and Yanqi Zhou and Wei Li and Peter J. Liu},
@@ -37,5 +38,20 @@ For the script to run, the model, the tokenizer, the database files should be in
   number  = {140},
   pages   = {1-67},
   url     = {http://jmlr.org/papers/v21/20-074.html}
+}
+```
+<br>
+
+Dataset reference
+```
+@article{zhongSeq2SQL2017,
+  author    = {Victor Zhong and
+               Caiming Xiong and
+               Richard Socher},
+  title     = {Seq2SQL: Generating Structured Queries from Natural Language using
+               Reinforcement Learning},
+  journal   = {CoRR},
+  volume    = {abs/1709.00103},
+  year      = {2017}
 }
 ```
