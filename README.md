@@ -5,4 +5,5 @@ This repo contains three types of files - Two python notebook files(database_cre
 
 ### Python notebook files
 ##### Database Creation
+##### Model creation
 
