@@ -62,6 +62,7 @@ def test_example(input_text, table_name):
 
     return output_text
 
+# THIS IF STATEMENT IS FOR ENTERING NEW QUERY ENTRY
 if text_query and not load_query:
     # Generate SQL query from txt query
     sql_query = test_example(text_query, selected_table)
@@ -81,6 +82,7 @@ if text_query and not load_query:
     except Exception as e:
         st.error(f'Error executing query: {e}')
 
+# THIS ELIF STATEMENT IS FOR LOADING PREVIOUS QUERY
 elif load_query and saved_query:
     # Display saved SQL query
     st.write('Loaded SQL Query:', query_dict[saved_query])
