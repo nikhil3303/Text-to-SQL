@@ -1,4 +1,4 @@
-#Text2SQL Application
+# Text2SQL Application
 
 ### Getting Started
 This repo contains two python notebook files ([database_creation.ipynb](database_creation.ipynb) and [model_retrain.ipynb](model_retrain.ipynb)), a .py script file(app.py) and a sqlite3 database file ([internship.db](internship.db)).
